@@ -444,13 +444,13 @@ others = [
         Review("Magical and graceful", 3.5),
     ),
     Show(
-        "Shanghai ERA Intersection of Time",
-        "https://kayjanw.wordpress.com/wp-content/uploads/2026/06/0cdd3a57-a82f-422b-a7aa-19217f6bc90a.jpg",
+        "Shanghai ERA 2 Spirit of Shanghai",
+        "https://kayjanw.wordpress.com/wp-content/uploads/2026/12/img_8159.jpeg",
         "",
         "2026-12-04 19:30",
         "Shanghai Circus World",
         "B section, Row 1, Seat 11",
-        Review("Better than before", 5),
+        Review("Too good, too short", 4.5),
     ),
 ]
 
