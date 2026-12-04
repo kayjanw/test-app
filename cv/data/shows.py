@@ -443,6 +443,15 @@ others = [
         "Door 1, Stalls Center, F-25",
         Review("Magical and graceful", 3.5),
     ),
+    Show(
+        "Shanghai ERA Intersection of Time",
+        "https://kayjanw.wordpress.com/wp-content/uploads/2026/06/0cdd3a57-a82f-422b-a7aa-19217f6bc90a.jpg",
+        "",
+        "2026-12-04 19:30",
+        "Shanghai Circus World",
+        "B section, Row 1, Seat 11",
+        Review("Better than before", 5),
+    ),
 ]
 
 shows_data: List[Tuple[List[Show], str]] = [
