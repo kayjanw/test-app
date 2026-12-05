@@ -126,6 +126,7 @@ bookshelf_leisure = [
         "Sweet Sweet Revenge Ltd.",
         "Jonas Jonasson",
         "https://kayjanw.wordpress.com/wp-content/uploads/2022/11/sweet-sweet-revenge.jpg?w=670",
+        Review("Humorous Fiction"),  # 2026-12-05
     ),
 ]
 bookshelf_thriller = [
