@@ -330,6 +330,7 @@ comedy = [
         "2026-12-09 20:00",
         "Drama Centre Theatre",
         "Stall, B-(7-11)",
+        Review("Funny, self-referential", 4.5),
     ),
 ]
 orchestra = [
