@@ -198,6 +198,12 @@ bookshelf_thriller = [
         "https://kayjanw.wordpress.com/wp-content/uploads/2026/10/img_7098.jpeg",
         Review("Crime"),  # 2026-10-31
     ),
+    Book(
+        "完美病人",
+        "秦森",
+        "https://kayjanw.wordpress.com/wp-content/uploads/2026/12/img_8355.jpeg",
+        # Review("Psychological Suspense"),
+    ),
 ]
 bookshelf_puzzle = [
     # 2025
