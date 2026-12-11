@@ -71,7 +71,7 @@ theatres = [
     Show(
         "And Then There Were None",
         "https://kayjanw.wordpress.com/wp-content/uploads/2022/11/250630-00047.jpeg",
-        "The Winterplayers",
+        "The Winter Players",
         "2026-06-25 19:00",
         "KC Arts Centre - Home of SRT",
         "Stalls, L-3",
@@ -103,6 +103,14 @@ theatres = [
         "The Blackbird Singapore (Gillman Barracks)",
         "General Admission",
         Review("Mental health focused", 2.5),
+    ),
+    Show(
+        "The Twelfth Night",
+        "https://kayjanw.wordpress.com/wp-content/uploads/2026/12/img_8458.webp",
+        "The Winter Players",
+        "2027-01-03 19:30",
+        "Esplanade Theatre Studio",
+        "General Admission",
     ),
 ]
 musicals = [
